@@ -1,7 +1,7 @@
 # ESE 124 Final Project - Maze Solver
 
 ## Overview
-This project is a maze-solving program that uses*Depth-First Search (DFS) and Breadth-First Search (BFS) to find a path from a start position to a goal position in a maze. The maze is represented as a grid/graph, and the algorithms explore possible routes until the goal is found.
+This project is a maze-solving program that uses Depth-First Search (DFS) and Breadth-First Search (BFS) to find a path from a start position to a goal position in a maze. The maze is represented as a grid/graph, and the algorithms explore possible routes until the goal is found.
 
 The program demonstrates how both DFS and BFS can be applied to pathfinding problems, while also showing the difference between simply finding a path and finding the shortest path.
 
